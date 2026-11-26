@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /Vo_finance/wp-admin/
+Allow: /Vo_finance/wp-admin/admin-ajax.php
+
+Sitemap: http://localhost/Vo_finance/sitemap_index.xml

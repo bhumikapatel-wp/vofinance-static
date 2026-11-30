@@ -2,7 +2,7 @@
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<url>
 		<loc>/</loc>
-		<lastmod>2026-10-01T06:32:13+00:00</lastmod>
+		<lastmod>2026-11-30T10:54:52+00:00</lastmod>
 		<image:image>
 			<image:loc>/wp-content/uploads/2026/09/empowering-communities-through-banking.webp</image:loc>
 		</image:image>
@@ -20,6 +20,23 @@
 		</image:image>
 		<image:image>
 			<image:loc>/wp-content/uploads/2026/10/ap.png</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>/contact/</loc>
+		<lastmod>2026-11-30T10:42:13+00:00</lastmod>
+	</url>
+	<url>
+		<loc>/services/personal-loans/</loc>
+		<lastmod>2026-11-30T10:18:28+00:00</lastmod>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/09/Individual-loan.webp</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/09/Personal-loan.webp</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>/wp-content/uploads/2026/09/VO-Intermediary-Services-Field-Team-and-Customer-Outside-Gujarat-Branch.webp</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -87,10 +104,6 @@
 		<lastmod>2026-10-01T05:07:29+00:00</lastmod>
 	</url>
 	<url>
-		<loc>/contact/</loc>
-		<lastmod>2026-10-01T05:07:03+00:00</lastmod>
-	</url>
-	<url>
 		<loc>/services/product-financing/</loc>
 		<lastmod>2026-10-01T05:01:58+00:00</lastmod>
 		<image:image>
@@ -114,19 +127,6 @@
 		</image:image>
 		<image:image>
 			<image:loc>/wp-content/uploads/2026/09/Affordable-Housing.webp</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc>/services/individual-loans/</loc>
-		<lastmod>2026-10-01T05:00:14+00:00</lastmod>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/09/Individual-loan.webp</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/09/Personal-loan.webp</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/09/VO-Intermediary-Services-Field-Team-and-Customer-Outside-Gujarat-Branch.webp</image:loc>
 		</image:image>
 	</url>
 	<url>
